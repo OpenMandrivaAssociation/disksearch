@@ -1,7 +1,7 @@
 Name:		disksearch
 Summary:	Catalog and search tool for removable media
 Version:	1.2.1
-Release:	7
+Release:	8
 Source:		http://prdownloads.sourceforge.net/disksearch/%{name}-%{version}.tar.bz2
 URL:		https://disksearch.sourceforge.net/
 License:	GPL
